@@ -33,8 +33,6 @@ The tool provides a simple terminal interface powered by WLZBI branding.
 - 🌐 HTTP/2 networking
 - 🔄 Randomized request host selection
 - 🆔 Dynamic device/session identifiers
-- 🖥️ Clean terminal interface
-- 🎨 WLZBI-powered terminal branding
 - 📦 Lightweight dependencies
 - 🐍 Python-based and easy to deploy
 
